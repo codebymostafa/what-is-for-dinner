@@ -1,0 +1,179 @@
+:root {
+  --main-color: oklch(70.5% 0.213 47.604);
+  --section-shadow:
+    0 5px 10px rgba(0, 0, 0, 0.1), 0 20px 40px rgba(0, 0, 0, 0.15);
+  --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  --main-transition: 0.3s;
+}
+.main-bg {
+  background-color: oklch(70.5% 0.213 47.604);
+}
+.main-text {
+  color: oklch(70.5% 0.213 47.604);
+}
+.dark-text {
+  color: oklch(44.6% 0.03 256.802);
+}
+.dark-bg {
+  background-color: oklch(44.6% 0.03 256.802);
+}
+.w-48 {
+  width: 3rem;
+}
+.h-48 {
+  height: 3rem;
+}
+.h-650 {
+  height: 40.625rem;
+}
+.w-30 {
+  width: 1.875rem;
+}
+.h-30 {
+  height: 1.875rem;
+}
+.f-xs {
+  font-size: 0.75rem;
+}
+.f-s {
+  font-size: 0.875rem;
+}
+.bg-flex {
+  background-color: oklch(98.5% 0.002 247.839);
+}
+img {
+  display: block;
+}
+body,
+.body-bg {
+  background-color: oklch(0.95 0.17 104.39 / 0.19);
+}
+header.bg-body {
+  box-shadow: var(--card-shadow);
+}
+nav ul li a {
+  transition: var(--main-transition);
+}
+nav ul li:hover a {
+  color: var(--main-color);
+}
+/* start section  */
+.reviews {
+  left: 20px;
+  top: 20px;
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+}
+
+.card-details {
+  left: 20px;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 24px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  color: var(--main-color);
+  background-color: oklch(95.4% 0.038 75.164);
+  border-radius: 0.625rem;
+  transition: var(--main-transition);
+}
+
+.icon:hover {
+  background-color: oklch(0.88 0.1 74.92);
+}
+.p-span {
+  padding: 4px 12px;
+  border-radius: 14px;
+}
+.p-span.green {
+  color: green;
+  background-color: oklch(96.2% 0.044 156.743);
+}
+.p-span.blue {
+  color: blue;
+  background-color: oklch(93.2% 0.032 255.585);
+}
+#pills-tab .nav-link.active {
+  background-color: transparent;
+  color: var(--main-color) !important;
+  border-bottom: 1px solid var(--main-color);
+}
+#pills-tab li button {
+  transition: var(--main-transition);
+  padding-bottom: 20px;
+}
+#pills-tab li:hover button {
+  color: black !important;
+}
+
+.style-all {
+  height: 350px;
+  overflow-y: auto;
+  scrollbar-color: oklch(75% 0.15 35/0.3) transparent;
+  scrollbar-width: thin;
+}
+
+.d-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+.d-grid i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 0.625rem;
+}
+.d-grid i.one {
+  color: var(--main-color);
+  background-color: oklch(95.4% 0.038 75.164);
+}
+.d-grid i.tow {
+  color: blue;
+  background-color: oklch(93.2% 0.032 255.585);
+}
+.d-grid i.three {
+  color: oklch(68.1% 0.162 75.834);
+  background-color: oklch(97.3% 0.071 103.193);
+}
+.d-grid i.four {
+  color: oklch(57.7% 0.245 27.325);
+  background-color: oklch(93.6% 0.032 17.717);
+}
+.d-grid i.five {
+  color: oklch(62.7% 0.194 149.214);
+  background-color: oklch(96.2% 0.044 156.743);
+}
+.d-grid i.sex {
+  color: oklch(59.2% 0.249 0.584);
+  background-color: oklch(94.8% 0.028 342.258);
+}
+
+.circle-check {
+  box-shadow: -3px 0px 0px 0px var(--main-color);
+}
+.btn {
+  border-color: var(--main-color);
+  transition: var(--main-transition);
+}
+.btn:hover {
+  background-color: var(--main-color);
+  border-color: var(--main-color);
+  transform: scale(1.1);
+}
+
+
+@media(max-width: 992px){
+  .title-media{
+    flex-direction: column;
+    margin-bottom: 2.5rem;
+  }
+}
